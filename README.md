@@ -8,11 +8,11 @@ bash
 git clone [https://github.com/yahiko-leader/Detection-Of-Dns-Tunnels-in-Network-Traffic-Minor-Project-.git](https://github.com/yahiko-leader/Detection-Of-Dns-Tunnels-in-Network-Traffic-Minor-Project-.git)
 cd Detection-Of-Dns-Tunnels-in-Network-Traffic-Minor-Project-
 
-###2. Pull the Latest Changes
+### 2. Pull the Latest Changes
 Before starting any new work, make sure your local codebase is up to date:
 --> git pull origin main
 
-###3. Make and Commit Your Changes
+### 3. Make and Commit Your Changes
 After editing or adding files on your local device:
 
 1. Check updated files:
