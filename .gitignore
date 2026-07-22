@@ -40,3 +40,5 @@ env/
 # IDE / Editor specific files
 .vscode/
 .idea/
+# macOS metadata files
+._*
