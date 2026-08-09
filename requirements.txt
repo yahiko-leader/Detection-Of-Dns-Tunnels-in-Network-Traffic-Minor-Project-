@@ -160,4 +160,4 @@ wrapt==2.3.0
 xgboost==3.2.0
 
 // for live capturing 
-pip freeze > requirements.txt
+sudo chown $USER /dev/bpf*
