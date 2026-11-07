@@ -1,0 +1,14 @@
+{
+  "Logistic Regression": {
+    "train_acc": 0.9819785875051706,
+    "test_acc": 0.9816668083000495
+  },
+  "Random Forest": {
+    "train_acc": 1.0,
+    "test_acc": 0.9999775052862577
+  },
+  "MLP (Neural Net)": {
+    "train_acc": 0.9994513782403364,
+    "test_acc": 0.9993526521267502
+  }
+}
